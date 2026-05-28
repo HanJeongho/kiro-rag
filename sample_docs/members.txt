@@ -1,0 +1,30 @@
+Meridian Coffee Cooperative — Member Farms (Fictional)
+
+The following member farms are part of the Meridian Coffee Cooperative.
+All farms and farmers listed here are fictional and were invented for
+the rag-pipeline-reference sample corpus.
+
+1.  Finca Alondra — 8.5 hectares at 1,620 m on the eastern flank of
+    the Meridian Ridge; specialises in washed Bourbon.
+2.  Finca Brisa Azul — 4.2 hectares at 1,480 m; produces honey-process
+    Caturra and Typica blends.
+3.  Finca Cañaveral — 11.0 hectares at 1,710 m; experimental natural
+    process lots, anaerobic tank fermentation since 2021.
+4.  Finca Dos Arroyos — 6.8 hectares at 1,540 m; family-operated since
+    the cooperative's founding year.
+5.  Finca El Faro — 9.4 hectares at 1,680 m; operates the
+    cooperative's highest-altitude drying patios.
+6.  Finca Garúa — 5.1 hectares at 1,520 m; shade-grown lots under
+    native Inga canopy.
+7.  Finca Huella Verde — 7.3 hectares at 1,590 m; certified
+    organic since 2018 by the cooperative's internal audit programme.
+8.  Finca La Serena — 10.2 hectares at 1,640 m; pioneered the
+    cooperative's pulp-composting initiative.
+9.  Finca Manantial — 3.9 hectares at 1,460 m; the smallest member
+    farm by area but the second-highest per-hectare yield.
+10. Finca Nueva Aurora — 12.7 hectares at 1,700 m; supplies the
+    cooperative's flagship competition lots.
+
+Membership is reviewed annually by the cooperative's board, which is
+chaired on a rotating two-year term. Ivy Kelani, the cooperative's
+founder, holds a non-voting lifetime advisory seat on the board.

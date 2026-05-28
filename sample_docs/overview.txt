@@ -1,0 +1,29 @@
+The Meridian Coffee Cooperative: An Overview
+
+The Meridian Coffee Cooperative is a small, fictional association of
+highland coffee growers that first organised in the year 2014. The
+cooperative was founded by Ivy Kelani, a former agronomy instructor who
+had spent the previous decade travelling between smallholder farms along
+the so-called Meridian Ridge, a mountain spine running roughly
+north-to-south through the fictional Province of Tavira. Ivy Kelani
+drafted the cooperative's original charter on a single sheet of ledger
+paper that is still displayed, framed, inside the cooperative's main
+cupping room at the Verano dry mill.
+
+At the time of its founding the cooperative counted only seven member
+farms and processed roughly forty metric tonnes of parchment coffee
+per harvest. Today the cooperative has grown to twenty-three member
+farms spread across three neighbouring valleys and processes between
+two hundred and two hundred sixty metric tonnes of parchment coffee
+annually, depending on weather and yields. Every member farm retains
+full ownership of its land and labour; the cooperative itself owns
+only the shared dry mill, the shared cupping lab, and a small export
+office in the town of Verano.
+
+The cooperative's stated mission, unchanged since Ivy Kelani's founding
+charter, is "to pay its member farms a transparent and predictable
+price per kilogram of green coffee, to defend the soil and water of
+the Meridian Ridge, and to keep the craft of specialty coffee in the
+hands of the people who actually grow it." Every document in this
+reference corpus is fictional and was authored specifically for the
+rag-pipeline-reference project.

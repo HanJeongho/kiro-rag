@@ -1,0 +1,38 @@
+Meridian Coffee Cooperative — Sustainability Practices
+
+This note summarises the sustainability practices that member farms of
+the Meridian Coffee Cooperative have agreed to follow under the
+cooperative's internal audit programme. The practices below are
+fictional and were authored for the rag-pipeline-reference sample
+corpus.
+
+Water. Every member farm is required to route wet-mill wastewater
+through a two-stage settling lagoon before any release into the
+Meridian Ridge watershed. The cooperative's shared dry mill at
+Verano recirculates ninety-two percent of its processing water on a
+rolling thirty-day average, and the remaining eight percent is used
+for on-site irrigation of a native-species buffer strip.
+
+Soil. Coffee pulp from both the member farms' individual wet mills
+and the shared dry mill is composted for no fewer than one hundred
+and twenty days before being returned to member farms as soil
+amendment. Finca La Serena pioneered the pulp-composting initiative
+in 2019, and the cooperative has extended it to every member farm as
+of the 2023 harvest.
+
+Shade. Member farms commit to maintaining at least thirty percent
+overhead shade cover, measured at flowering, using native Inga and
+Erythrina species. Finca Garúa's lots are grown under one hundred
+percent native Inga canopy and are used as the cooperative's
+reference plot for shade-cover calibration.
+
+Pest management. The cooperative's internal audit programme
+prohibits the use of synthetic pesticides on any member farm.
+Coffee leaf rust and coffee berry borer are managed through a
+combination of resistant cultivars, pruning, and targeted
+biological controls, overseen by an agronomist from the
+cooperative's shared cupping lab.
+
+These practices are reviewed every two years by the cooperative's
+board. The most recent review was completed in 2024 and is
+summarised in the cooperative's 2024 harvest notes.
